@@ -14,7 +14,11 @@ class RegisterApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(title: 'Lab L3', home: RegisterPage());
+    return const MaterialApp(
+      debugShowCheckedModeBanner: false,
+      title: 'Lab L3',
+      home: RegisterPage(),
+    );
   }
 }
 
